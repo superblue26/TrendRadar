@@ -7,17 +7,13 @@ on:
 
   workflow_dispatch:
 
-concurrency:
-  group: crawler-v2-${{ github.ref_name }}
-  cancel-in-progress: true
-
 permissions:
   contents: write
   actions: write
 
 jobs:
   crawl:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     timeout-minutes: 15
 
     steps:
